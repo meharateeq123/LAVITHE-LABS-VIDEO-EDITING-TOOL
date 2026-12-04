@@ -1,0 +1,22 @@
+---
+name: sha3-bolt1-shorts
+description: "sha3 (Sha'Carri NOT Giving Up) and bolt1 (Bolt 9.58 untouchable) shorts, delivered 2026-10-16 in the Rise-and-Run framing with hero motion graphics"
+metadata:
+  node_type: memory
+  type: project
+  originSessionId: 235ea8ac-0266-4464-b2f5-9013b8b8160a
+  modified: 2026-10-16T14:16:16.648Z
+---
+
+Both built 2026-10-16 after the user asked for "heavy, beautiful" motion graphics plus the reference framing ([[reference-framing-rise-and-run]]).
+
+- `output/shorts/sha3/Sha’Carri Richardson JUST Proved She's NOT Giving Up!.mp4` — 19.65s, 7 long beds. The Budapest results board read **MJW 10.62 WL, Alfred 10.74, Richardson 10.76** (pzF2HH7VFXA @1052s), so the gap graphic says 0.14s.
+- `output/shorts/bolt1/Usain Bolt's 9.58 World Record Is STILL Untouchable!.mp4` — 20.46s, 9 beds from World Athletics Berlin 2009 (ol9fiOAditk) + Tokyo 25 (nOjWjGrjUCo, Seville 9.77).
+
+Reusable pieces:
+- `remotion/src/components/Gfx.tsx` (bolt1 has the full set): RankPanel, Stopwatch, GapMeter, YearsSpan, TimeBars, Challenge — glass slabs with a sweeping conic border, spring entries, all in the band y≈1230 between the face and the subtitles. Graphic SFX hits only.
+- `bake.mjs` with pan (cx → cx1) and a `fill` mode that crops a share of the frame (for a board that must read whole) over a blurred copy.
+- `shorts/vo_words.py <proj> "Wrong=Right"...` makes vo-words.json + words.ts with name fixes.
+- Cuts.tsx: zoom punch + 5-frame blur, no white flash. Subtitles are yellow #FFE14D.
+
+Traps: a broadcast slow-mo can carry a focus pull (London 170.8s); a scene-change detector at 0.3 misses soft cuts, so use 0.12.

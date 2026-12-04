@@ -1,159 +1,93 @@
-- [Bell Darlington film](bell-darlington-film.md) - output/bell1, rendered
-- [Reddick Southern 500 film](reddick-southern-500-film.md) - output/reddick1
-- [Flick render commands](flick-render-commands.md) - Studio, still QC, GPU flags, crash-proof chunked rendering
-- [Flick scene completeness check](flick-scene-completeness-check.md) - grep every custom component for real scene usage
-- [Flick footage pacing](flick-footage-pacing.md) - never stretch one clip over a long scene
-- [Map animation screen time](map-animation-screen-time.md) - globe/map = 5-7s beat over footage, never a scene
-- [Card and transition style](flick-card-and-transition-style.md) - image cards are boxes with a big image
-- [Graphic exit timing](flick-graphic-exit-timing.md) - graphics fade ~1s after content lands
-- [Quote scene style](flick-quote-scene-style.md) - sharp bottom-centre caption, not a full graphic
-- [Hook clip boxed style](flick-hook-clip-boxed-style.md) - bordered box on a clean blurred backdrop
-- [Flick: no game footage](flick-no-game-footage.md) - real footage carries the film
-- [Flick: no repeat clips across shorts](flick-no-repeat-clips-across-shorts.md) - no clip reused from ANY earlier short
-- [Flick shorts visual style upgrade](flick-shorts-visual-style-upgrade.md) - named-person photos in an ID card over footage
-- [Möbius film: portraits missing](mobius-film-portraits-missing.md) - scene 5 needs listing.jpg, mobius.jpg
-- [Möbius film: VO word sync](mobius-film-vo-word-sync.md) - beats from whisper word timestamps
-- [Möbius film: label glide](mobius-film-label-glide.md) - labels slide when changing side, never jump
-- [Möbius film: 2K render](mobius-film-2k-render.md) - rendered 2026-09-15
-- [Möbius film: reference = restyle one thing](mobius-film-reference-means-restyle.md) - a reference video = change one named element
-- [Graham's number film](graham-film.md) - manimgl\graham, 10 scenes, 384s VO
-- [Larson Southern 500 film](larson-southern-500-film.md) - output/larson1 hook-clip + chunked render
-- [Flick moving-label collision](flick-moving-label-collision.md) - progress rail: pin labels at fixed ends
-- [Flick Studio blur-scrub artifact](flick-studio-blur-scrub-artifact.md) - ribbed texture in a screenshot is a scrub glitch
-- [Flick VO file location](flick-vo-file-location.md) - VO lands in Downloads\Music, ad-hoc name
-- [Flick minimize plain-text scenes](flick-minimize-plain-text-scenes.md) - prefer image/comparison cards
-- [Keselowski Hocevar film](keselowski-hocevar-film.md) - output/keselowski1 delivered
-- [Flick swimming folder](flick-swimming-folder.md) - D:\flick\swimming with its own CLAUDE.md
-- [Flick suspense hook format](flick-suspense-hook-format.md) - old cold-open (replaced by modern 10s hook)
-- [Flick no AV1 source](flick-no-av1-source.md) - grab h264/avc1, never AV1
-- [Ayden Tan film](ayden-tan-film.md) - swimming/ayden1 delivered 09-16
-- [Shorts need energy](flick-shorts-energy.md) - "maza ni aya": punch cuts + popping cards
-- [Info without cards](flick-info-without-cards.md) - a card box is not the default for a fact
-- [Shot relevance](flick-shot-relevance.md) - every shot matches the line over it
-- [Athletics shorts](flick-athletics-shorts.md) - track & field in output/shorts
-- [yt-dlp fps filter trap](flick-ytdlp-fps-filter-trap.md) - [fps<=30] drops NASCAR/FloRacing to 480p
-- [Lyles short](lyles1-short.md) - delivered 09-19
-- [Steenbergen short](steenbergen1-short.md) - delivered 09-19
-- [Shorts audio level](flick-shorts-audio-level.md) - shorts shipped ~19 dB too quiet
-- [Blaney Bristol film](long3-blaney-bristol-film.md) - output/long3 rendered 09-21
-- [Clip sourcing QC gates (all films)](flick-swimming-no-subtitle-clips.md) - reject clips with burned-in subtitles
-- [Image fallback when no clip](flick-image-fallback-when-no-clip.md) - no clip passes QC: use a still
-- [Bubba Kansas short](bubba1-short.md) - delivered 09-24
-- [Long-film clip rules](flick-long-film-clip-rules.md) - beats <=3s, no clip/image twice
-- [Yu Zidi film (yuzidi4)](yuzidi4-film.md) - rendered 09-23
-- [Tatjana Smith film (tsmith1)](tsmith1-film.md) - built 09-24, not rendered
-- [Short file named by title](flick-short-file-named-by-title.md) - deliver as <title>.mp4
-- [ManimGL framing and overlap](manim-framing-and-overlap.md) - inside frame, nothing overlapping
-- [ManimGL studio part rebuild](manimgl-studio-part-rebuild.md) - rebuild only the broken stretch
-- [Fractions film](fractions-film.md) - rendered 09-26 at 2K
-- [Euler film](euler-film.md) - manimgl\euler, 10 scenes
-- [Laplace film](laplace-film.md) - manimgl\laplace, first House Style v2 film
-- [ManimGL house style v2](manimgl-house-style-v2.md) - default ManimGL look: glossy dark-blue floor
-- [ManimGL colour scheme change](manimgl-colour-scheme-change.md) - how the palette was chosen
-- [Overhead Finish camera rule](overhead-finish-camera-rule.md) - angled slow orbit, end overhead
-- [Camera: rise only when needed](camera-rise-when-needed.md) - don't end every clip overhead
-- [Camera from the front](camera-front-not-side.md) - theta ~0 (max ±6°)
-- [Camera never still](camera-never-still.md) - always slow zoom + drift
-- [Camera keep close](camera-keep-close.md) - frame height <= ~12
-- [Arrows + labels](manimgl-arrows-and-labels.md) - Callout label + arrow in every scene
-- [Focus Zoom camera rule](focus-zoom-camera-rule.md) - zoom on what the VO names
-- [Long-film scripts must be heavy](manimgl-scripts-must-be-heavy.md) - simple scripts rejected
-- [Scripts: minimum 1300 words](manimgl-script-min-1300-words.md) - long-film scripts >=1300 words
-- [PowerShell UTF-8 rewrite trap](powershell-utf8-rewrite-trap.md) - never Get-Content|Set-Content source
-- [Kansas chase short](kansas1-short.md) - delivered 09-24
-- [Tatjana Smith comeback short](tsmith2-short.md) - delivered 09-24
-- [LA 2028 triathlon short](tri1-short.md) - delivered 09-24
-- [Milak short](milak1-short.md) - delivered 09-25
-- [Popovici short](popovici1-short.md) - delivered 09-25
-- [3 races chase short](chase2-short.md) - delivered 09-25
-- [Maths shorts: script depth](maths-shorts-script-depth.md) - needs a real why + payoff
-- [Maths shorts: 1080 finals](maths-shorts-4k.md) - finals 1080x1920 native
-- [Shorts: render only on request](shorts-render-on-request.md) - build + check, report
-- [Maths shorts: formulas on top](maths-shorts-formulas-on-top.md) - equations at top of 9:16
-- [Möbius shorts](mobius-shorts.md) - 9:16 in manimgl\shorts, short_kit + _check
-- [Kansas short 2](kansas2-short.md) - delivered 09-25
-- [Kyle Larson long film (long5)](long5-film.md) - delivered 09-26
-- [Zhang Yufei short](zhang1-short.md) - delivered 09-26
-- [Shin Ohashi short](ohashi1-short.md) - delivered 09-26
-- [Yu Zidi 3-gold short](yuzidi5-short.md) - delivered 09-26
-- [Hamlin Kansas warning short](hamlin4-short.md) - delivered 09-26
-- [Keselowski crew chief short](keselowski2-short.md) - delivered 09-26
-- [Blaney Hocevar follow-up short](blaney3-short.md) - delivered 09-26
-- [Zhang Zhanshuo short](zhang2-short.md) - delivered 09-26
-- [Kansas short 3](kansas3-short.md) - delivered 09-27
-- [Yu Zidi season short](yuzidi6-short.md) - delivered 09-28
-- [Zhang Yufei short 2](zhang3-short.md) - in swimming/zhang4 after a folder collision
-- [ShaCarri 2026 statement short](richardson3-short.md) - delivered 09-28
-- [Zhang Yufei title-defense film (zhang3)](zhang3-film.md) - delivered 09-28, 1080p
-- [Puripol Boonson short](puripol1-short.md) - delivered 09-28
-- [Yu Zidi vs McIntosh film (yuzidi7)](yuzidi7-film.md) - delivered 09-29
-- [Yu Zidi vs McIntosh short (yuzidi8)](yuzidi8-short.md) - delivered 09-29
-- [Marchand-Ohashi scary short](ohashi2-short.md) - delivered 09-29
-- [Zhang Zhanshuo 7-golds short](zhang5-short.md) - delivered 09-30
-- [World Cup preview short](worldcup1-short.md) - delivered 09-30
-- [Surfing channel analysis](surfing-channel-analysis.md) - surfing started 10-01
-- [World Cup opening-day short](worldcup2-short.md) - delivered 10-01
-- [Eddie Aikau film (eddie1)](eddie1-film.md) - first surfing film
-- [Brachistochrone film](brachistochrone-black-floor.md) - black floor + steel grid
+## Working with the user
+- [Low token use](low-token-use.md) - 'token ziada ni khanai'; lean reads, short replies
+- [Answer questions, do not act](answer-questions-dont-act.md) - a question gets an answer only; nothing until told
 - [Progress updates](progress-updates.md) - 1-2 line status after every step
-- [BedChain span bug](flick-bedchain-span-bug.md) - span = baked clip's real length
-- [Graphics variety](flick-graphics-variety.md) - use the whole graphics library
-- [Yu Zidi rankings film (yuzidi10)](yuzidi10-film.md) - delivered 10-04
-- [Zhang shorts zhang8/zhang9](zhang8-zhang9-shorts.md) - delivered 10-05
-- [Egor Kornev short](kornev1-short.md) - built 10-03, not rendered
-- [McEvoy short rebuild](mcevoy2-short.md) - delivered 10-03
-- [Haughey 20th gold short](haughey2-short.md) - built 10-03, not rendered
-- [Graham rearrangement film](graham-rearrangement-film.md) - manimgl\graham_rearrange built
-- [Studio opens the old film](studio-opens-old-film.md) - set ACTIVE with the scenes
-- [Pythagoras proofs film](pythagoras-film.md) - delivered 10-07 at 2K
-- [Stick-figure shorts](stick-figure-shorts.md) - Animation-vs-Math look, stick_kit.py
-- [Shorts: no dead opening](shorts-no-dead-opening.md) - artwork on screen from t=0.2
-- [Standalone maths shorts batch](maths-shorts-standalone-batch.md) - Banach-Tarski, horn, Cantor, eversion, four-colour, 0.999
-- [News shorts s3/s4](news-shorts-s3-s4.md) - delivered 10-10
-- [No overlaps, right first time](manimgl-no-overlap-first-time.md) - standing rule
-- [Schrodinger film](schrodinger-film.md) - 2K 10-09; three QC passes
+- [No re-edits after render](no-reedits-after-render.md) - stills QC myself even if user says render; after render only join
+- [Open folder after render](open-folder-after-render.md) - explorer /select the final mp4
+- [Render with 2 workers](render-two-workers.md) - default 2; check D: space first
+- [Check project folder is free](check-project-folder-free.md) - Test-Path + ListAgents; long films use <name>-long
+- [Flick VO file location](flick-vo-file-location.md) - VO lands in Downloads\Music, ad-hoc name
+- [PowerShell UTF-8 rewrite trap](powershell-utf8-rewrite-trap.md) - never Get-Content|Set-Content source
 - [Scripts as paragraphs](scripts-as-paragraphs.md) - narration only, paragraphs, in chat
-- [House 3D floor plan](house-3d-floorplan.md) - D:\flick\3d-Floorplans GLB
-- [No re-edits after render](no-reedits-after-render.md) - check everything first; after render only join
-- [Horn + Banach films](horn-banach-films.md) - 2K 10-12; NVENC 3-session limit
-- [Subtitles at bottom](subtitles-at-bottom.md) - subtitles at bottom; no : or ? in filenames
-- [Shorts editing rules 2026-10-12](shorts-editing-rules-2026-10-12.md) - word-for-word subs, relevant clips, faces framed
-- [No graphic/board beds](no-graphic-board-beds.md) - show the face under a person's line
-- [Kornev 21.28 film (kornev4)](kornev4-film.md) - delivered 10-13; shot library, yt-dlp dev build
-- [Reference style (user's own edit)](reference-style-sha-warning.md) - long 3s clips, one-word italic subs
-- [Coetze 22.09 film (coetze1)](coetze1-film.md) - delivered 10-14; VO via gdown
-- [Ohashi 2:04.83 film (ohashi3)](ohashi3-film.md) - 2K 10-16; scale(4/3) wrapper
-- [No Olympic Channel logo](olympic-channel-logo.md) - crop it out, check full-size frames
-- [Reference framing (Rise and Run)](reference-framing-rise-and-run.md) - subject fills 9:16, slow-mo, yellow subs
-- [sha3 + bolt1 shorts](sha3-bolt1-shorts.md) - delivered 10-16; Gfx.tsx, vo_words.py
-- [naz2 + beth2 surfing shorts](naz2-beth2-shorts.md) - delivered 10-16
-- [Yu Zidi truth film (yuzidi16)](yuzidi16-film.md) - 2K 10-19; Ladder/Race/Medals graphics
-- [0.999... film (nines)](nines-film.md) - 2K 10-19; check D: space; pin_times.py
-- [Coetze $100k short (coetze3)](coetze3-short.md) - delivered 10-20; $ in title trap
-- [Walsh 22.75 short (walsh4)](walsh4-short.md) - delivered 10-20
-- [Zhang 13 golds film (zhang12)](zhang12-film.md) - 2K 10-20; wrong-photo traps
-- [Yu Yiting 400 IM short (yiting1)](yiting1-short.md) - delivered 10-21
-- [McSharry three-peat short (mona1)](mona1-short.md) - delivered 10-21
-- [Walsh 22.75 film (walsh5)](walsh5-film.md) - 2K 10-21; FaceCard v2
-- [Adrianna Ching film (ching1)](ching1-film.md) - 2K 10-22; reject AI frames
-- [Person image cards](flick-person-image-cards.md) - PhotoCard for each named person
-- [Graphics on top](graphics-on-top.md) - graphics in the upper frame; render shorts one at a time
-- [Robots H2-X film (robots1)](robots1-film.md) - output/robots1, Studio 3013
-- [Ultimate Bots S2 film (robots2)](robots2-ultimate-bots.md) - output/robots2, Studio 3015
-- [No cut transitions](no-cut-transitions.md) - plain hard cuts only
-- [Clips 3-4s, graphic = clip, blur behind](clips-min-3s-graphic-matches-clip.md) - clips 3-4s; graphic on its subject's clip
-- [Prime gaps film (primes)](primes-film.md) - 2K 10-21; TeX \div trap
-- [No simple maths films](manimgl-no-simple-films.md) - every scene needs a moving 3D hero + camera
-- [7 discoveries film (seven)](seven-film.md) - 3D props, autofit camera
-- [Hook music rotation](flick-hook-music-rotation.md) - music-only hook; next: driving-ambition
+
+## Swimming long films (current pipeline)
+- [Flick swimming folder](flick-swimming-folder.md) - D:\flick\swimming with its own CLAUDE.md
+- [APPROVED long-film style v2](flick-long-film-approved-v2.md) - mccarthy1 v2 template
+- [Default graphics kit](flick-default-graphics-kit.md) - ORIGINAL kit; Lane timing-board was a one-off (ag-long)
+- [Graphics variety](flick-graphics-variety.md) - HARD CAPS: 12+ types, none >15%, quotes <=5, never same type twice in a row
 - [Modern 10s hook (DEFAULT)](flick-modern-hook-10s.md) - boxed clip, word-timed cuts, name slam
-- [Haughey new-approach film (haughey3)](haughey3-film.md) - 2K 10-24; first Hook10 film
-- [Xu Jiayu 22.03 film (xu1)](xu1-film.md) - 2K 10-26
-- [Zhang 0.03 + Yu Zidi 13 shorts](zhang13-yuzidi17-shorts.md) - delivered 10-27
-- [Maths shorts batch 2026-10-26](maths-shorts-batch-2026-10-26.md) - ten paradox shorts; off-by-one VO trap
-- [Prime spirals film (Remotion)](spirals-film.md) - Remotion + three.js Galaxy engine; rendered 10-27
-- [Spirals verdict: just ok](spirals-verdict-just-ok.md) - "bs ok hai": review as a viewer, no dead stretches
-- [Coin rotation film (coins)](coins-film.md) - rendered 10-28; 3 workers max; glide() for cameras
-- [Maths films in Remotion Studio](remotion-for-maths-films.md) - build in Remotion, Studio on while building
-- [Robot 100m 8.64 film (robots3)](robots3-film.md) - output/robots3, Studio 3016, Hook10 hook + re-picked relevant beds, no graphics/VO yet
-- [Full subject in frame](flick-full-subject-in-frame.md) - never crop a robot/person's head; check every bed's framing + exact-action match before showing
+- [Hook music rotation](flick-hook-music-rotation.md) - music-only hook; check NEXT track
+- [No repeated-looking clips](flick-no-repeated-looking-clips.md) - source <=25%, setup <=8-10 beds, never back to back
+- [Clips 3-4s, graphic = clip](clips-min-3s-graphic-matches-clip.md) / [Long-film clip rules](flick-long-film-clip-rules.md) / [No cut transitions](no-cut-transitions.md)
+- [Graphics on top](graphics-on-top.md) / [No graphic/board beds](no-graphic-board-beds.md) / [Graphic exit timing](flick-graphic-exit-timing.md)
+- [Blur only where logo is](blur-only-where-logo-is.md) - timed + tight blur boxes; no wide bands that stay after logo leaves
+- [Shot relevance](flick-shot-relevance.md) / [Framing + athlete arrows](flick-framing-and-athlete-arrows.md) / [Full subject in frame](flick-full-subject-in-frame.md)
+- [Selective slow-mo](flick-selective-slowmo.md) - last ~1s of special moments only
+- [Clip sourcing QC gates](flick-swimming-no-subtitle-clips.md) / [No Olympic Channel logo](olympic-channel-logo.md) / [No AV1 source](flick-no-av1-source.md)
+- [Footage quality rules](footage-quality-rules-2026-10-29.md) - 1080p+, judge real sharpness
+- [Image rules](flick-image-usage-rules.md) / [Stills: athletes only](flick-stills-athletes-only-no-reuse.md) / [Image fallback](flick-image-fallback-when-no-clip.md) / [Person image cards](flick-person-image-cards.md)
+- [Flick render commands](flick-render-commands.md) - chunked rendering, GPU flags
+- [Studio from= prop trap](studio-from-prop-trap.md) / [Studio black flash](flick-studio-black-flash.md) / [Blur-scrub artifact](flick-studio-blur-scrub-artifact.md)
+- [SilkMap: no Americas](silkmap-no-americas.md) / [BedChain span bug](flick-bedchain-span-bug.md) / [Text shake](text-shake-pixel-snapping.md)
+- [Map animation screen time](map-animation-screen-time.md) - 5-7s beat over footage, never a scene
+
+## Swimming long films (projects, newest first)
+- [Curzan 53.63 WR Beijing (curzan-long)](curzan-long-film.md) - 12-03 rendered, no Beijing race footage, Ub photos + Map3D
+- [Proshin beats Guiliano (proshin-long)](proshin-long-film.md) - 12-02, no Proshin footage, Wc pillarbox traps, Driving Ambition
+- [Douglass 200 IM WR Beijing (douglass-im-long)](douglass-im-long-film.md) - 12-01, rendered, Sports Highlights; old-VO trap
+- [Lochte records under threat (lochte-long)](lochte-long-film.md) - 11-29, engineai pipeline, Sports Highlights
+- [Alexy vs Kornev & McEvoy (alexy-battle-long)](alexy-battle-long-film.md) - 11-23, kharun pipeline, VO in Downloads
+- [Kharun 19.39 (kharun-long)](kharun-long-film.md) - 11-16, original kit, sources/crops/card photos
+- [Alexy vs Guiliano (ag-long)](ag-long-film.md) - rendered 11-14, Lane.tsx timing-board kit
+- [Douglass/Walsh tie (dw50-long)](dw50-long-film.md) - rendered 11-12; kill stale render via taskkill /T
+- [Zhang 50 fly (zhang-fly-long)](zhang-fly-long-film.md) - TEMP=D:\flick\tmp; FAR resolver
+- [Wellbrock](wellbrock-long-film.md) / [China artistic](china-artistic-long-film.md) / [Douglass 49.64](douglass-long-film.md) / [Liebmann](liebmann-long-film.md)
+- [Yu Zidi lifestyle](yuzidi-life-long-film.md) - ALLOW lists / [Jack Alexy 44.64](alexy-long-film.md) - GPU driver trap
+- [Mathias](mathias-long-film.md) / [McCarthy](mccarthy1-film.md) / [Xu](xu1-film.md) / [Haughey3](haughey3-film.md) / [Ching](ching1-film.md) / [Walsh5](walsh5-film.md)
+- [Zhang12](zhang12-film.md) / [Yu Zidi16](yuzidi16-film.md) / [Ohashi3](ohashi3-film.md) / [Coetze1](coetze1-film.md) / [Kornev4](kornev4-film.md) / [Yu Zidi10](yuzidi10-film.md)
+- [Yu Zidi7](yuzidi7-film.md) / [Zhang3](zhang3-film.md) / [Yu Zidi4](yuzidi4-film.md) / [Tsmith1](tsmith1-film.md) / [Ayden Tan](ayden-tan-film.md)
+
+## Shorts
+- [samsung2 retention short](samsung2-short.md) - 12-01 built not rendered, windows used, grip_anim 3D
+- [APPROVED short template (mccarthy3)](shorts-reference-mccarthy3.md) / [Commentary-short template (mcevoy2)](commentary-short-template.md)
+- [Shorts editing rules 10-29](shorts-editing-rules-2026-10-29.md) / [10-12](shorts-editing-rules-2026-10-12.md) / [No blur-band graphics](shorts-no-blur-band-graphics.md) / [Min 2 images](shorts-min-2-images.md)
+- [No whoosh on cuts](shorts-no-whoosh-on-cuts.md) - 'shain shain' SFX removed 11-27; cuts silent
+- [No speed lines](shorts-no-speed-lines.md) - streaks over footage look like a fault
+- [Technical lines = 3D](shorts-technical-lines-3d.md) - how-it-works VO lines get ManimGL 3D, not clips
+- [Robot shorts retention](robot-shorts-retention.md) - 1s hook, open loop, centre subscribe end
+- [Shorts energy](flick-shorts-energy.md) / [No dead opening](shorts-no-dead-opening.md) / [Audio level](flick-shorts-audio-level.md) / [Render only on request](shorts-render-on-request.md)
+- [File named by title](flick-short-file-named-by-title.md) / [Subtitles at bottom](subtitles-at-bottom.md) / [No repeat clips across shorts](flick-no-repeat-clips-across-shorts.md)
+- [Delivered shorts log](shorts-delivered-log.md) - check sources used before
+- [Visual style upgrade](flick-shorts-visual-style-upgrade.md) / [Reference style](reference-style-sha-warning.md) / [Rise and Run framing](reference-framing-rise-and-run.md) / [Music: Mixkit](music-source-mixkit.md)
+- [Melissa-Masai/Brady athletics shorts](melmasai1-brady1-shorts.md) - 11-19, Studio 3094/3095, cards on top
+- [Maya/Naz4 surfing shorts](maya1-naz4-shorts.md) - 11-19, Studio 3092/3093, whisper CPU only
+- Recent: [Zain/Chang](zain1-chang1-shorts.md) / [Art smile/lift](artsmile1-artlift1-shorts.md) / [Kolesnichenko/247/USA](artscore1-art247-artusa1-shorts.md) / [Werro/JW](werro3-jw1-shorts.md) / [Zhang13/Yuzidi17](zhang13-yuzidi17-shorts.md) / [Laird/Slater](laird2-slater2-shorts.md) / [Kornev1](kornev1-short.md) / [Haughey2](haughey2-short.md) / [Athletics](flick-athletics-shorts.md)
+
+## Other topics
+- [5 SHTF guns film (guns-long)](guns-long-film.md) - D:\flick\guns, preview w/o VO, Studio 3062; proxies + 1080p sections
+- [Guns: no manufacturing](guns-no-manufacturing.md) - zero factory shots; Gun Warehouse style clips
+- [Guns: show what VO says](guns-show-what-vo-says.md) - gun line = that gun, ammo only on ammo lines
+- Robot SHORTS: [guide file](robot-shorts-guide.md) - ROBOT_SHORTS_GUIDE.md in shorts\; separate from maths
+- Robots: [Simplexity iX (simplexity-long)](simplexity-long-film.md) - 11-24, VO pending, 至简动力 sources
+- Robots: [Robot Olympics (robots-long)](robots-long-film.md) - 11-21, logo BLUR boxes, Studio 3096 / [robots1](robots1-film.md) / [robots2](robots2-ultimate-bots.md) / [robots3](robots3-film.md)
+- [Machinery films = 3D explainers](machinery-films-3d-explainers.md) - robots/guns/cars/trucks: how-it-works lines in realistic 3D, rest clips
+- Robots: [Robots faster than Bolt (robotbolt-long)](robotbolt-long-film.md) - 12-02, Map3D globe, joints/sprint 3D beats, timed blur
+- Robots: [Westcol $100k robot chaos (westcol-long)](westcol-long-film.md) - 11-30, Robot3D self-built, YT section downloads
+- Robots: [EngineAI fight-to-dance (engineai-long)](engineai-long-film.md) - 11-28, HK footage thin, SilkMap HK zoom
+- Surfing: [Andy Irons / Lyndie (irons-long)](irons-long-film.md) - 11-25, shotgrid QC, trailer traps
+- Surfing: [channel analysis](surfing-channel-analysis.md) / [Eddie Aikau](eddie1-film.md)
+- NASCAR (D:\flick\output): [Bell](bell-darlington-film.md) / [Reddick](reddick-southern-500-film.md) / [Larson](larson-southern-500-film.md) / [Long5](long5-film.md) / [Blaney](long3-blaney-bristol-film.md) / [Keselowski](keselowski-hocevar-film.md) / [yt-dlp fps trap](flick-ytdlp-fps-filter-trap.md)
+- Flick general: [scene completeness](flick-scene-completeness-check.md) / [footage pacing](flick-footage-pacing.md) / [cards](flick-card-and-transition-style.md) / [quote style](flick-quote-scene-style.md) / [hook clip box](flick-hook-clip-boxed-style.md) / [no game footage](flick-no-game-footage.md) / [info without cards](flick-info-without-cards.md) / [minimize text](flick-minimize-plain-text-scenes.md) / [moving labels](flick-moving-label-collision.md) / [old suspense hook](flick-suspense-hook-format.md)
+- House: [3D floor plan](house-3d-floorplan.md)
+- Website: [Bloom Bunkers site](bloom-bunkers-website.md) - D:\bloom bunkers, live on bloombunkers.com, cPanel API deploy (FTP blocked)
+
+## Maths films (Remotion / ManimGL)
+- Rules: [Remotion for maths](remotion-for-maths-films.md) / [Manim board](maths-equations-manim-board.md) / [Headings not subtitles](maths-films-headings-not-subtitles.md) / [Hook fast beats](maths-hook-fast-beats.md) / [Camera-move transitions](maths-camera-move-transitions.md) / [Camera slow, never empty](maths-camera-slow-no-empty.md) / [Board text QC](maths-board-text-qc.md) / [No simple films](manimgl-no-simple-films.md) / [Heavy scripts](manimgl-scripts-must-be-heavy.md) / [Min 1300 words](manimgl-script-min-1300-words.md)
+- ManimGL: [house style v2](manimgl-house-style-v2.md) / [colours](manimgl-colour-scheme-change.md) / [framing+overlap](manim-framing-and-overlap.md) / [no overlap first time](manimgl-no-overlap-first-time.md) / [arrows+labels](manimgl-arrows-and-labels.md) / [part rebuild](manimgl-studio-part-rebuild.md)
+- Camera: [overhead finish](overhead-finish-camera-rule.md) / [rise when needed](camera-rise-when-needed.md) / [front](camera-front-not-side.md) / [never still](camera-never-still.md) / [keep close](camera-keep-close.md) / [focus zoom](focus-zoom-camera-rule.md)
+- Shorts: [10-short batch 11-29](maths-shorts-batch-2026-11-29.md) - sieve..maps, ONE folder ten-shorts, no empty floor, no overlap / [realistic document prop](maths-shorts-page-realistic.md) - every short, any paper = real paper / [script depth](maths-shorts-script-depth.md) / [1080 finals](maths-shorts-4k.md) / [formulas on top](maths-shorts-formulas-on-top.md) / [realistic 3D](maths-shorts-realistic-3d.md) / [batch 10-26](maths-shorts-batch-2026-10-26.md) / [standalone batch](maths-shorts-standalone-batch.md) / [Möbius shorts](mobius-shorts.md) / [stick figures](stick-figure-shorts.md)
+- Films: [Kakeya](kakeya-film.md) - rendered 12-01 (3 workers), Studio 3065 / [Neptune](neptune-film.md) - rendered 11-27; node_modules junction, never copy / [Fourier](fourier-film.md) / [Gödel](godel-film.md) / [Hilbert](hilbert-film.md) / [Cantor](cantor-film.md) / [Galois](galois-film.md) / [Einstein](einstein-film.md) / [Machines](machines-film.md) / [Lonely Runner](lonely-film.md) / [Ramanujan](ramanujan-film.md) / [Bubbles](bubbles-film.md) / [Coins](coins-film.md) / [Spirals](spirals-film.md) + [verdict](spirals-verdict-just-ok.md) / [Seven](seven-film.md) / [Primes](primes-film.md) / [Nines](nines-film.md) / [Horn+Banach](horn-banach-films.md) / [Schrodinger](schrodinger-film.md) / [Pythagoras](pythagoras-film.md) / [Graham rearrange](graham-rearrangement-film.md) / [Laplace](laplace-film.md) / [Euler](euler-film.md) / [Fractions](fractions-film.md) / [Graham](graham-film.md) / [Brachistochrone](brachistochrone-black-floor.md)
+- Möbius: [portraits](mobius-film-portraits-missing.md) / [word sync](mobius-film-vo-word-sync.md) / [label glide](mobius-film-label-glide.md) / [2K render](mobius-film-2k-render.md) / [reference = restyle one thing](mobius-film-reference-means-restyle.md)
+- [Rules library D:\virus](virus-rules-folder.md) - MATH_SHORT_RULES.md + math memory copies; keep updated
+- [Studio opens the old film](studio-opens-old-film.md) - set ACTIVE with the scenes
+- [Copy scripts to clipboard](scripts-copy-to-clipboard.md) - save .txt + Set-Clipboard with every script

@@ -34,3 +34,5 @@ Robot 016 (b13) wears a "天工 Ultra" head label, so it is Tiangong Ultra, the 
 **Relevance pass (2026-10-28):** cgtn939 is the **9.39 heat**, not the 8.64 final, so never put it under an 8.64 line. In `final` the 8.64 race runs from 445.9 to 463.7: a tracking shot 452.8-457.8, then the finish-line view from 457.9. It carries a games logo top-left and a purple race timer bottom-right, so crop [0.67,0.67,0.17,0.17]. 436.3-441.3 is a red robot close-up, used for the "hardware" line.
 
 Next steps: graphics for the main film, then VO alignment. Render only when the user asks.
+
+**Graphics (2026-10-28):** 10 main-film graphics in Film.tsx (G map, each inBeat on its subject's clip): GamesBug b1, VsBars robot-vs-Bolt b6, Tiangong FaceCard b13 (id/tiangong.jpg from bed 13), ChipRow BUILT TO b17, BALANCE CONTROL tag b28 (atlas@47.95 rise), CRASH tag b31 (ncau@26.9, sparks local 1.7s), engineer-upgrade chips b37/b38, RecordLadder 9.39/8.86/8.64 b55, 2025 21.50 vs 2026 8.64 b62, EndTitle b68. New Gfx: VsBars, RecordLadder, ChipRow. Atlas source hides cuts at 8.34 12.11 25.43 31.83 39.24 44.14 51.52 54.62.
